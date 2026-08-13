@@ -119,7 +119,7 @@ function PizzaCard({ name, prize, secPrize, img }) {
                 </span>
               </a>
 
-              <div className="w-full mb-6 overflow-hidden rounded-2xl border border-yellow-200 bg-white shadow-xl">
+              <div className="w-full mb-6 overflow-hidden rounded-2xl border border-yellow-200 bg-white shadow-xl mx-0 sm:mx-auto">
                 <div className="bg-yellow-400 px-6 py-5">
                   <h1 className="text-2xl font-bold text-black">
                     Enter Your Details
