@@ -20,7 +20,7 @@ function ComboSection() {
           ALL <ChevronRight size={16} />
         </a>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-5 py-5">
+      <div className="mx-auto grid grid-cols-2 gap-5 py-5 md:grid-cols-3 lg:grid-cols-4">
         <PizzaCard
           name={"Slice Box"}
           prize="899"
