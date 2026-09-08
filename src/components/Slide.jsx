@@ -16,10 +16,14 @@ import {
 } from "lucide-react";
 
 import { Link } from "react-router-dom";
+import ProfileLogIn from "./ProfileLogIn";
 
 function Slide() {
   const [menuOpen, setMenuOpen] = useState(false);
-
+  const [profile, setProfile] = useState(false);
+const openedProfile = () => {
+  setProfile(true)
+}
   return (
     <>
       <aside className="hidden lg:flex fixed left-0 top-0 h-screen w-20 bg-white border-r border-gray-200 flex-col items-center py-7 z-50">
@@ -35,7 +39,7 @@ function Slide() {
         >
           <House size={21} />
         </Link>
-     
+
         <Link
           to="/products"
           className="w-11 h-11 cursor-pointer rounded-[8px] mb-7 text-yellow-500 flex items-center justify-center hover:bg-gray-100 hover:text-gray-600 transition"
@@ -49,34 +53,33 @@ function Slide() {
         >
           <Flame size={21} />
         </Link>
-      
+
         <Link
           to="/locations"
           className="w-11 h-11 cursor-pointer rounded-[8px] mb-7 text-gray-500 flex items-center justify-center hover:bg-gray-100 hover:text-gray-600 transition"
         >
           <MapPin size={21} />
         </Link>
-   
+
         <Link
           to="/offers"
           className="w-11 h-11 cursor-pointer rounded-[8px] mb-7 text-pink-500 flex items-center justify-center hover:bg-gray-100 hover:text-gray-600 transition"
         >
           <Gift size={21} />
         </Link>
-        <Link
-          to="/profile"
-          className="w-11 h-11 cursor-pointer rounded-[8px] mb-7 text-gray-500 flex items-center justify-center hover:bg-gray-100 hover:text-gray-600 transition"
-        >
+
+        <button onClick={openedProfile} className="w-11 h-11 cursor-pointer rounded-[8px] mb-7 text-gray-500 flex items-center justify-center hover:bg-gray-100 hover:text-gray-600 transition">
           <UserRound size={21} />
-        </Link>
-    
+        </button>
+         {profile && (<ProfileLogIn setProfile={setProfile} />)}
+
         <Link
           to="/cart"
           className="w-11 h-11 cursor-pointer rounded-[8px] mb-7 text-gray-500 flex items-center justify-center hover:bg-gray-100 hover:text-gray-600 transition"
         >
           <ShoppingBag size={21} />
         </Link>
-   
+
         <button className="w-11 h-11 cursor-pointer rounded-[8px] text-gray-500 flex items-center justify-center hover:bg-gray-100 hover:text-gray-600 transition">
           <Moon size={21} />
         </button>
@@ -84,7 +87,6 @@ function Slide() {
 
       <aside className="lg:hidden fixed bottom-1 left-1 right-1 z-50 px-3">
         <div className="relative w-full h-[66px] rounded-[34px] bg-white/90 backdrop-blur-md border border-gray-200 shadow-lg grid grid-cols-5 items-center">
-          
           <div className="flex justify-center">
             <div className="flex justify-center">
               <Link
@@ -142,7 +144,6 @@ function Slide() {
       <aside
         className={`fixed top-0 left-0 h-screen w-[320px] sm:w-[350px] bg-white z-[70] shadow-2xl flex flex-col transition-transform duration-300 ease-out ${menuOpen ? "translate-x-0" : "-translate-x-full"}`}
       >
-   
         <div className="h-[105px] shrink-0 border-b border-gray-200 flex items-center justify-between px-6">
           <div className="flex items-center gap-3">
             <div className="w-[58px] h-[58px] rounded-full bg-yellow-500 text-black flex items-center justify-center shadow-lg shadow-yellow-100 border-[3px] border-white shrink-0">
@@ -255,7 +256,7 @@ function Slide() {
             <span className="ml-auto text-gray-300 text-xl">›</span>
           </Link>
 
-          <Link
+          {/* <Link
             to="/profile"
             onClick={() => setMenuOpen(false)}
             className="w-full h-[56px] flex items-center gap-4 text-gray-600 hover:text-gray-900 transition"
@@ -263,7 +264,7 @@ function Slide() {
             <UserRound size={21} strokeWidth={1.8} className="text-gray-400" />
             <span className="font-bold text-[16px]">My Account</span>
             <span className="ml-auto text-gray-300 text-xl">›</span>
-          </Link>
+          </Link> */}
         </div>
 
         <div className="shrink-0 bg-white px-6 pt-3 pb-2 border-t border-gray-100">

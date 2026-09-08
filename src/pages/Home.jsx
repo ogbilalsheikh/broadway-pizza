@@ -13,11 +13,13 @@ import DessertsSection from "../components/DessertsSection";
 import ExtraSection from "../components/ExtraSection";
 import AppGoogleCard from "../components/AppGoogleCard";
 import FooterSection from "../components/FooterSection";
+import SearchSection from '../components/searchSection';
 
 function Home() {
   return (
     <>
       <HeroImage />
+      <SearchSection />
       <TrendingSection />
       <MidNightSection />
       <ComboSection />

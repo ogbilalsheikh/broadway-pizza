@@ -5,7 +5,6 @@ import Home from "./pages/Home";
 import Products from "./pages/Products";
 import HotDeals from "./pages/HotDeals";
 import Cart from "./pages/Cart";
-import Profile from "./pages/Profile";
 
 import { Routes, Route } from "react-router-dom";
 
@@ -23,7 +22,6 @@ function App() {
             <Route path="/products" element={<Products />} />
             <Route path="/hot-deals" element={<HotDeals />} />
             <Route path="/cart" element={<Cart />} />
-            <Route path="/profile" element={<Profile />} />
           </Routes>
 
         </div>

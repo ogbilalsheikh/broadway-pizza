@@ -101,7 +101,7 @@ function PizzaCard({ name, prize, secPrize, img }) {
               </div>
             </div>
 
-            <form className="mx-8">
+            <form className="mx-0 sm:mx-8">
               <div className="bg-gray-100 flex justify-center rounded-[8px] mb-6">
                 <button
                   type="button"
